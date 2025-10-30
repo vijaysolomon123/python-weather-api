@@ -1,0 +1,26 @@
+Python cache
+
+pycache/
+*.pyc
+
+Virtual environments
+
+venv/
+.venv/
+env/
+.env/
+
+Secrets
+
+This is the most important line!
+
+It prevents your .env file with your
+
+secret key from being uploaded to GitHub.
+
+*.env
+
+OS-specific files
+
+.DS_Store
+Thumbs.db
